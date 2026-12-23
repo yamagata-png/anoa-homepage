@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>喫茶 亜乃亜</title>
+<meta name="claude:search" content="喫茶店「亜乃亜」のホームページ。窓辺の席とコーヒー、クリームソーダの絵から始まり、気分から選べるおすすめ、湯気に合わせたひと呼吸、全84品のお品書き、お店の案内が並ぶ。桃色の壁とワイン色の椅子を基調にした、カフェ・コーヒー店のサイト。">
+<meta name="description" content="コーヒーと、作りたてのごはん。喫茶 亜乃亜のホームページです。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Antique+Soft&family=Zen+Maru+Gothic:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--wall:light-dark(#f2bfa8,#4b2531);--ray:light-dark(#fbdcc4,#5e3039);--ink:light-dark(#431522,#ffe9dc);
+--page:light-dark(#fffaf7,#2a121b);--soft:light-dark(#fbe3d7,#3b1a26);--line:light-dark(#e6c3b4,#66394a);
+--wine:#7d2238;--wine2:#5e1629;--wine3:#963249;--melon:light-dark(#0b7350,#7fe0b4);
+--sky1:light-dark(#ffe9b8,#2c2f5c);--sky2:light-dark(#fff7e4,#8a5576);--hill:light-dark(#d9d3a0,#4b3b62);--hill2:light-dark(#a9b98a,#352b4d);
+--wood:light-dark(#a9643f,#7a4430);--wood2:light-dark(#8a4c2f,#5c3024);--frame:light-dark(#fff3ea,#8a5560)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--ink);font:500 16.5px/1.9 "Zen Maru Gothic","Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;overflow-x:clip}
+h1,h2,h3,p{word-break:auto-phrase}
+h1,h2,h3,.brand{font-family:"Zen Antique Soft","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:400;margin:0;line-height:1.3}
+h2{font-size:clamp(28px,3.6vw,42px);text-wrap:balance}h3{font-size:23px}p{margin:0}
+.in{max-width:1180px;margin:auto}.band{padding:clamp(56px,7vw,104px) max(5vw,18px)}
+a{color:inherit}:focus-visible{outline:3px solid var(--melon);outline-offset:3px;border-radius:8px}
+.lead{max-width:36em;margin-top:12px}
+nav{position:absolute;z-index:2;inset:0 0 auto;padding:14px max(5vw,18px)}
+nav .in{display:flex;justify-content:space-between;align-items:center;gap:12px}
+nav a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+nav div div{display:flex;gap:clamp(14px,3vw,34px)}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.brand{font-size:22px}
+header{position:relative;background:var(--wall);height:clamp(580px,53vw,820px);overflow:hidden}
+header>svg{position:absolute;inset:0;width:100%;height:100%}
+.hi{position:relative;max-width:none;padding:clamp(100px,8.5vw,150px) max(5vw,18px,calc(50vw - 590px)) 0}
+h1{font-size:clamp(34px,4.1vw,52px);line-height:1.4}
+header .btn{background:#fffaf5;color:var(--wine2)}header .btn:hover{background:#fbdcc4}
+.hi p{margin-top:16px;max-width:25em}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 30px;border-radius:26px;border:0;background:var(--wine);color:#fff4ec;font:inherit;font-weight:700;line-height:1;text-decoration:none;cursor:pointer;margin-top:26px}
+.btn:hover{background:var(--wine3)}
+@media(max-width:999px){header{height:auto;display:flex;flex-direction:column-reverse}.hi{padding-top:100px}header>svg{position:static;flex:none;display:block;height:clamp(340px,60vw,560px);margin-top:12px}}
+.moods{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px;margin-top:36px}
+.moods article{background:var(--soft);border-radius:28px;overflow:hidden;display:flex;flex-direction:column}
+.moods svg{display:block;width:100%;height:170px;background:var(--wall)}
+.moods article>div{padding:20px 22px 24px}
+dl{margin:8px 0 0}.it{display:flex;justify-content:space-between;gap:14px;padding:7px 0;border-bottom:1px solid var(--line)}
+.it dt small{font-size:13.5px;margin-left:.6em;opacity:.85}.it dd{margin:0;white-space:nowrap;font-variant-numeric:tabular-nums}
+.moods .it:last-child{border:0}
+#breath{background:var(--wine);color:#fff0e6;text-align:center}
+#breath .lead{margin-inline:auto}#breath svg{display:block;width:min(280px,70vw);margin:20px auto 0}
+#breath .btn{background:#fff0e6;color:var(--wine2);margin-top:14px}#breath :focus-visible{outline-color:#fff}
+#say{font-size:22px;min-height:2em;margin-top:6px}
+.steam path{fill:none;stroke:#ffe9dc;stroke-width:9;stroke-linecap:round;opacity:.55}
+.steam{transform-origin:50% 100%;transform-box:fill-box}
+#breath.on .steam{animation:br 10s ease-in-out infinite}
+@keyframes br{0%,100%{transform:scale(.8,.55);opacity:.45}40%{transform:scale(1.12,1.12);opacity:1}}
+header .steam path{stroke:#fff;opacity:.7;animation:up 7s ease-in-out infinite alternate}
+@keyframes up{to{transform:translateY(-10px);opacity:.35}}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 34px}
+.tabs button{min-height:48px;padding:0 24px;border-radius:24px;border:2px solid var(--line);background:none;color:inherit;font:inherit;font-weight:700;line-height:1;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--wine);border-color:var(--wine);color:#fff4ec}
+#list{columns:2 290px;column-gap:48px}#list section{break-inside:avoid;margin-bottom:36px}
+.win dt{color:var(--melon);font-weight:700}
+#shop{background:var(--soft)}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 56px;margin-top:28px}
+.info div{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:7em 1fr}
+.info dt{font-weight:700}.info dd{margin:0}.info a{display:inline-block;padding-block:6px;margin-block:-6px;text-underline-offset:5px}
+footer{background:var(--wine2);color:#ffe9dc;padding:48px max(5vw,18px)}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}footer .brand{font-size:30px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
+</style></head><body>
+<nav aria-label="ページ内"><div class="in"><a class="brand" href="#top">亜乃亜</a><div><a href="#mood">おすすめ</a><a href="#menu">お品書き</a><a href="#shop">ご案内</a></div></div></nav>
+<header id="top">
+<svg viewBox="0 0 1200 700" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="窓辺の席に置かれたコーヒーとクリームソーダの絵">
+<defs><linearGradient id="sk" x2="0" y2="1"><stop style="stop-color:var(--sky1)"/><stop offset="1" style="stop-color:var(--sky2)"/></linearGradient>
+<linearGradient id="so" x2="0" y2="1"><stop stop-color="#8fe3b0"/><stop offset="1" stop-color="#1fa873"/></linearGradient>
+<clipPath id="wi"><path d="M640 430V210a220 150 0 0 1 440 0V430z"/></clipPath>
+<clipPath id="cu"><path d="M690 462h200c0 88-34 134-100 134s-100-46-100-134z"/></clipPath>
+<clipPath id="gl"><path d="M968 392h116l-14 160q-3 14-16 14h-56q-13 0-16-14z"/></clipPath></defs>
+<path d="M640 120L1080 120 720 700H60z" fill="var(--ray)" opacity=".75"/>
+<path d="M618 440V210a242 172 0 0 1 484 0V440z" fill="var(--frame)"/>
+<g clip-path="url(#wi)"><path d="M600 40h520v420H600z" fill="url(#sk)"/><circle cx="960" cy="170" r="42" fill="#fff6d8"/>
+<path d="M600 330q120-90 250-30t270-40v200H600z" fill="var(--hill)"/><path d="M600 390q150-70 290-20t230-40v130H600z" fill="var(--hill2)"/>
+<path d="M600 90q90 10 170 70" stroke="var(--wood2)" stroke-width="7" fill="none"/>
+<g fill="var(--hill2)"><ellipse cx="672" cy="112" rx="30" ry="13" transform="rotate(-20 672 112)"/><ellipse cx="700" cy="140" rx="28" ry="12" transform="rotate(50 700 140)"/><ellipse cx="740" cy="132" rx="28" ry="12" transform="rotate(-15 740 132)"/><ellipse cx="768" cy="172" rx="26" ry="11" transform="rotate(60 768 172)"/></g></g>
+<path d="M860 62V430M640 250h440" stroke="var(--frame)" stroke-width="13"/><path d="M600 428h520v20H600z" fill="var(--frame)"/>
+<path d="M0 700V478q0-44 44-44h452q44 0 44 44 0-44 44-44h572q44 0 44 44V700z" fill="var(--wine)"/>
+<path d="M0 478q0-44 44-44h452q44 0 44 44 0-44 44-44h572q44 0 44 44" fill="none" stroke="var(--wine3)" stroke-width="10"/>
+<path d="M540 480V600M135 460v140M270 460v140M405 460v140M700 460v140M860 460v140M1030 460v140" stroke="var(--wine2)" stroke-width="5" stroke-linecap="round"/>
+<path d="M0 578h1200v122H0z" fill="var(--wood)"/><path d="M0 578h1200v9H0z" fill="#fff" opacity=".28"/><path d="M0 672h1200v28H0z" fill="var(--wood2)"/>
+<ellipse cx="745" cy="636" rx="190" ry="18" fill="var(--wood2)"/><ellipse cx="985" cy="622" rx="100" ry="13" fill="var(--wood2)"/>
+<ellipse cx="790" cy="616" rx="162" ry="25" fill="#e8cfc4"/><ellipse cx="790" cy="609" rx="162" ry="24" fill="#fffaf5"/><ellipse cx="790" cy="606" rx="92" ry="12" fill="#ecd5ca"/>
+<path d="M880 490c74-14 74 74-18 72" fill="none" stroke="#fffaf5" stroke-width="17"/>
+<path d="M690 462h200c0 88-34 134-100 134s-100-46-100-134z" fill="#fffaf5"/><g clip-path="url(#cu)"><path d="M690 450h62c-10 90 18 130 60 150H690z" fill="#ecd5ca"/><path d="M680 500h220v9H680z" fill="var(--wine3)"/></g>
+<ellipse cx="790" cy="462" rx="100" ry="21" fill="#fffaf5"/><ellipse cx="790" cy="464" rx="88" ry="15" fill="#4a2216"/><path d="M730 460q50-14 110 0" stroke="#a7643c" stroke-width="4" fill="none" stroke-linecap="round"/>
+<g class="steam"><path d="M762 430c-26-36 24-54 0-96"/><path d="M806 424c-28-42 28-62 2-114"/></g>
+<path d="M1000 620q26-10 26-54 0 44 26 54z" fill="#d6f1e3"/><ellipse cx="1026" cy="618" rx="46" ry="8" fill="#e9faf2"/>
+<path d="M1052 420L1092 270" stroke="#fffaf5" stroke-width="10" stroke-linecap="round"/>
+<path d="M960 372h132l-20 182q-3 16-18 16h-56q-15 0-18-16z" fill="#effbf5" opacity=".75"/>
+<g clip-path="url(#gl)"><path d="M950 392h150v180H950z" fill="url(#so)"/><path d="M968 392h22l14 180h-26z" fill="#fff" opacity=".35"/><g fill="#fff" opacity=".7"><circle cx="1010" cy="500" r="5"/><circle cx="1040" cy="460" r="6"/><circle cx="1030" cy="530" r="4"/><circle cx="1058" cy="510" r="4"/><circle cx="1016" cy="440" r="4"/></g></g>
+<path d="M972 392c-4-74 104-80 106-8 8 20-14 24-24 14-10 14-28 12-34 0-14 14-46 14-48-6z" fill="#fff7df"/><path d="M972 392c-3-40 20-60 44-62-24 20-26 44-18 70-14 6-25 2-26-8z" fill="#f0dcb4"/>
+<path d="M1012 326q-6-40 26-58" stroke="#6d3a22" stroke-width="4" fill="none"/><circle cx="1010" cy="332" r="17" fill="#d3263f"/><circle cx="1015" cy="326" r="5" fill="#fff" opacity=".8"/>
+</svg>
+<div class="hi in"><h1>ゆっくり、<br>していってください。</h1><p>コーヒーを一杯だけでも、ごはんをしっかりでも。喫茶 亜乃亜は、ひと休みのための場所です。</p><a class="btn" href="#mood">今日の一品を選ぶ</a></div>
+</header>
+<main>
+<section class="band" id="mood"><div class="in"><h2>今の気分は、どれに近いですか</h2><p class="lead">お品書きは84品あります。迷ったら、気分に近いところから選んでみてください。</p><div class="moods" id="ms"></div></div></section>
+<section class="band" id="breath"><div class="in"><h2>湯気に合わせて、ひと呼吸</h2><p class="lead">湯気がのぼる間に吸って、しずむ間にゆっくり吐きます。</p>
+<svg viewBox="0 0 280 260" aria-hidden="true"><g class="steam"><path d="M112 138c-26-36 24-54 0-104"/><path d="M142 134c-28-42 28-62 2-118"/><path d="M174 138c-26-36 24-54 0-104"/></g><ellipse cx="140" cy="240" rx="112" ry="15" fill="#e8cfc4"/><path d="M212 172c52-8 48 52-14 50" fill="none" stroke="#fffaf5" stroke-width="12"/><path d="M66 154h148c0 60-24 84-74 84s-74-24-74-84z" fill="#fffaf5"/><ellipse cx="140" cy="154" rx="74" ry="14" fill="#ecd5ca"/><ellipse cx="140" cy="156" rx="64" ry="9" fill="#4a2216"/></svg>
+<p id="say" aria-live="off">準備ができたら、どうぞ</p><button class="btn" id="go" type="button">はじめる</button></div></section>
+<section class="band" id="menu"><div class="in"><h2>お品書き</h2><p class="lead">表示価格はすべて税込みです。</p><div class="tabs" id="tb" role="group" aria-label="お品書きの種類"></div><div id="list"></div></div></section>
+<section class="band" id="shop"><div class="in"><h2>お店のご案内</h2>
+<dl class="info"><div><dt>営業時間</dt><dd>7:00〜16:00</dd></div><div><dt>定休日</dt><dd>毎週火曜日</dd></div><div><dt>所在地</dt><dd>大阪市鶴見区緑4-1-6<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A7%E9%98%AA%E5%B8%82%E9%B6%B4%E8%A6%8B%E5%8C%BA%E7%B7%914-1-6">地図で見る</a></dd></div><div><dt>電話</dt><dd><a href="tel:0669554366">06-6955-4366</a></dd></div><div><dt>駐車場</dt><dd>なし</dd></div><div><dt>お支払い</dt><dd>現金のみ</dd></div></dl></div></section>
+</main>
+<footer><div class="in"><span class="brand">亜乃亜</span><span>またのお越しをお待ちしています。</span><a href="#top">上へ戻る</a></div></footer>
+<script>{
+const $=i=>document.getElementById(i);
+// お品書き：[グループ, 見出し, "品名|補足|価格"]。値段の変更はここだけ直せば、おすすめ欄にも反映されます
+const M=[
+['飲みもの','コーヒー',['ブレンドコーヒー||400','アメリカンコーヒー||400','アイスコーヒー||400','カフェオーレ|ホット・アイス|450','ウィンナーコーヒー||500','コーヒーフロート||500']],
+['飲みもの','紅茶',['セイロンティー||300','アイスレモンティー||300','アイスミルクティー||300','ロイヤルミルクティー||350']],
+['飲みもの','ソフトドリンク',['ミルク|ホット・アイス|300','カルピス|ホット・アイス|300','コーラ||300','ソーダ||300','オレンジジュース|100%|300','アップルジュース|100%|300','カルピスソーダ||350','トマトジュース||350','ヨーグルトドリンク||350','コーラフロート||400','クリームソーダ||400','ココア|ホット・アイス|400','ホットレモン|生|400','健康ジュース||400','レモンスカッシュ|生|450','ミックスジュース||450','バナナジュース||450','ジュース|生|480']],
+['お食事','ピラフ',['ピラフ||450','高菜ピラフ||550','オムライス||550','ドライカレー||550','サーモンピラフ||600','シーフードピラフ||600','ミンチカツピラフ||600','唐揚げピラフ||650','ハンバーグピラフ||700','カツピラフ||750','エビピラフ||750']],
+['お食事','パスタ',['イタリアン||500','ミート||550','アサリ|コンソメ・クリーム|600','ミンチカツイタリアン||650','ミンチカツミート||700','唐揚げイタリアン||700','唐揚げミート||750','ハンバーグイタリアン||750','ハンバーグミート||800','カツイタリアン||800','カツミート||850']],
+['お食事','定食・丼',['サーモンフライ定食||550','ミンチカツ定食||550','唐揚げ定食||600','焼きそば定食||650','ハンバーグ定食||700','豚定食|生姜・おろし|700','カツ丼||700','焼きそば玉子のせ定食||750','とんかつ定食||750','エビ定食||750','カキフライ定食|冬季限定|800','焼肉定食||850']],
+['お食事','カレー',['カレー||450','サーモンフライカレー||600','ミンチカツカレー||600','カツカレー||700','エビカレー||700']],
+['お食事','焼きそば',['焼きそば|単品|450','焼きそば玉子のせ|単品|550']],
+['軽食・デザート','トースト',['トースト||200','シナモントースト||300','玉子トースト||350','ハムトースト||350','ツナトースト||400','ミックストースト||450']],
+['軽食・デザート','サンド',['玉子サンド||450','ハムサンド||450','ツナサンド||450','ミックスサンド||450','カツサンド||600']],
+['軽食・デザート','デザート',['ヨーグルト||300','ホットケーキ||350','フルーツヨーグルト||350','アイスクリーム||350']]];
+const row=s=>{const[n,t,p]=s.split('|');return`<div class="it${t=='冬季限定'?' win':''}"><dt>${n}${t?`<small>${t}</small>`:''}</dt><dd>${p}円</dd></div>`};
+const find=n=>M.flatMap(m=>m[2]).find(s=>s.split('|')[0]==n);
+const plate='<ellipse cx="150" cy="146" rx="98" ry="14" fill="#e8cfc4"/><ellipse cx="150" cy="141" rx="98" ry="14" fill="#fffaf5"/>';
+const S=[
+['ほっとひと息つきたい',['ブレンドコーヒー','ロイヤルミルクティー','ホットレモン'],plate+'<path d="M194 84c40-6 38 38-8 38" fill="none" stroke="#fffaf5" stroke-width="9"/><path d="M96 72h108c0 48-18 66-54 66s-54-18-54-66z" fill="#fffaf5"/><path d="M96 72h32c-4 40 8 58 24 66-38 0-56-18-56-66z" fill="#ecd5ca"/><ellipse cx="150" cy="72" rx="54" ry="11" fill="#fffaf5"/><ellipse cx="150" cy="73" rx="46" ry="7" fill="#4a2216"/><path d="M138 54c-12-16 12-22 0-38M162 54c-12-16 12-22 0-38" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".8"/>'],
+['しっかり食べたい',['オムライス','カツカレー','とんかつ定食'],plate+'<path d="M76 136c4-52 44-74 80-72 40 2 66 30 70 72-40 8-110 8-150 0z" fill="#f7c948"/><path d="M76 136c4-52 44-74 80-72-40 12-54 40-50 76-12 0-22-2-30-4z" fill="#dfa72c"/><path d="M118 88c14-14 22 14 36 0s22 14 40 2c8 12 0 22-10 20-10 14-20 2-30 6-14 8-36-6-36-28z" fill="#c9283a"/>'],
+['甘いものがほしい',['クリームソーダ','ホットケーキ','ココア'],plate+'<path d="M78 118h144v12q0 10-72 10t-72-10z" fill="#e2a55c"/><ellipse cx="150" cy="117" rx="72" ry="13" fill="#b9682f"/><path d="M82 92h136v12q0 10-68 10t-68-10z" fill="#e2a55c"/><ellipse cx="150" cy="91" rx="68" ry="13" fill="#b9682f"/><path d="M112 90q38-14 80 2-2 10-8 8l-2 22q-6 6-9 0l-2-20q-30 6-59-12z" fill="#7a3413"/><path d="M134 74l30-6 12 12-30 8z" fill="#fff0a8"/><path d="M146 88l30-8v9l-30 8z" fill="#ecc95a"/><path d="M134 74l12 14v9l-12-13z" fill="#d9b03e"/>'],
+['軽くつまみたい',['ミックスサンド','玉子トースト','シナモントースト'],plate+[70,152].map(x=>`<g transform="translate(${x} 60)"><path d="M0 76L40 0l40 76z" fill="#fff3d6"/><path d="M12 53h56l6 11H6z" fill="#f7c948"/><path d="M18 42h44l6 11H12z" fill="#f08f97"/><path d="M23 33h34l5 9H18z" fill="#5fae5a"/><path d="M0 76L40 0l4 8L10 76z" fill="#c67f3d"/></g>`).join('')]];
+$('ms').innerHTML=S.map(([h,l,g])=>`<article><svg viewBox="0 0 300 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M170 0h130L190 170H20z" fill="var(--ray)"/><path d="M-300 138h900v32h-900z" fill="var(--wood)"/>${g}</svg><div><h3>${h}</h3><dl>${l.map(n=>row(find(n))).join('')}</dl></div></article>`).join('');
+const G=[...new Set(M.map(m=>m[0]))];
+const show=g=>{$('list').innerHTML=M.filter(m=>m[0]==g).map(m=>`<section><h3>${m[1]}</h3><dl>${m[2].map(row).join('')}</dl></section>`).join('');for(const b of $('tb').children)b.setAttribute('aria-pressed',b.textContent==g)};
+$('tb').innerHTML=G.map(g=>`<button type="button">${g}</button>`).join('');
+$('tb').onclick=e=>{if(e.target.tagName=='BUTTON')show(e.target.textContent)};show(G[0]);
+let t=0;const cyc=()=>{$('say').textContent='吸って';t=setTimeout(()=>{$('say').textContent='ゆっくり吐いて';t=setTimeout(cyc,6000)},4000)};
+$('go').onclick=()=>{const on=$('breath').classList.toggle('on');clearTimeout(t);$('go').textContent=on?'おわる':'はじめる';on?cyc():$('say').textContent='おつかれさまでした'};
+}</script></body></html>
